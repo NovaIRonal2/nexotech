@@ -1,0 +1,10 @@
+name: NexoTech Tienda
+type: module
+description: Tipo de contenido Producto, tienda y chatbot Nova (n8n + Groq).
+package: NexoTech
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:node
+  - drupal:field
+  - drupal:taxonomy
+  - drupal:options

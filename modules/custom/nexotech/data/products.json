@@ -1,0 +1,194 @@
+{
+ "categories": [
+  "Laptops",
+  "Computadoras",
+  "Componentes",
+  "Monitores",
+  "Periféricos",
+  "Almacenamiento",
+  "Redes",
+  "Accesorios"
+ ],
+ "products": [
+  {
+   "id": 1,
+   "n": "Lenovo IdeaPad Slim 3",
+   "b": "Lenovo",
+   "c": "Laptops",
+   "p": 2199,
+   "s": "Core i5 · 8 GB RAM · SSD 512 GB",
+   "i": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 2,
+   "n": "ASUS TUF Gaming",
+   "b": "ASUS",
+   "c": "Laptops",
+   "p": 4299,
+   "s": "Laptop para gaming y creación",
+   "i": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 3,
+   "n": "Monitor Samsung 24 pulgadas",
+   "b": "Samsung",
+   "c": "Monitores",
+   "p": 699,
+   "s": "Pantalla Full HD · 24 pulgadas",
+   "i": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 4,
+   "n": "Tarjeta gráfica GeForce RTX",
+   "b": "NVIDIA",
+   "c": "Componentes",
+   "p": 2499,
+   "s": "Gráficos de alto rendimiento",
+   "i": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 5,
+   "n": "Teclado mecánico RGB",
+   "b": "Redragon",
+   "c": "Periféricos",
+   "p": 189,
+   "s": "Teclas mecánicas · Iluminación RGB",
+   "i": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 6,
+   "n": "Mouse gamer",
+   "b": "Logitech",
+   "c": "Periféricos",
+   "p": 129,
+   "s": "Diseño ergonómico y precisión",
+   "i": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 7,
+   "n": "Audífonos inalámbricos",
+   "b": "Sony",
+   "c": "Periféricos",
+   "p": 299,
+   "s": "Audio envolvente · Bluetooth",
+   "i": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 8,
+   "n": "Unidad SSD portátil",
+   "b": "Kingston",
+   "c": "Componentes",
+   "p": 259,
+   "s": "Almacenamiento rápido",
+   "i": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 9,
+   "n": "MacBook Air 13",
+   "b": "Apple",
+   "c": "Laptops",
+   "p": 3899,
+   "s": "Apple M2 · 8 GB RAM · SSD 256 GB",
+   "i": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 10,
+   "n": "HP 15 Ryzen 5",
+   "b": "HP",
+   "c": "Laptops",
+   "p": 2399,
+   "s": "Ryzen 5 · 16 GB RAM · SSD 512 GB",
+   "i": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 11,
+   "n": "PC Gamer Ryzen 5 RTX 4060",
+   "b": "NexoTech",
+   "c": "Computadoras",
+   "p": 4299,
+   "s": "Ryzen 5 · RTX 4060 · 16 GB RAM",
+   "i": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 12,
+   "n": "Procesador AMD Ryzen 7",
+   "b": "AMD",
+   "c": "Componentes",
+   "p": 1199,
+   "s": "8 núcleos · Alto rendimiento",
+   "i": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 13,
+   "n": "Placa madre MSI B550",
+   "b": "MSI",
+   "c": "Componentes",
+   "p": 599,
+   "s": "Socket AM4 · DDR4 · M.2",
+   "i": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 14,
+   "n": "Memoria RAM DDR4 16 GB",
+   "b": "Kingston",
+   "c": "Componentes",
+   "p": 179,
+   "s": "16 GB · 3200 MHz",
+   "i": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 15,
+   "n": "SSD NVMe 1 TB",
+   "b": "WD",
+   "c": "Almacenamiento",
+   "p": 329,
+   "s": "NVMe · 1 TB · Alta velocidad",
+   "i": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 16,
+   "n": "Monitor LG UltraGear 27",
+   "b": "LG",
+   "c": "Monitores",
+   "p": 1099,
+   "s": "27 pulgadas · 144 Hz · Full HD",
+   "i": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 17,
+   "n": "Webcam Full HD",
+   "b": "Logitech",
+   "c": "Periféricos",
+   "p": 219,
+   "s": "1080p · Micrófono integrado",
+   "i": "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 18,
+   "n": "Router Wi-Fi 6",
+   "b": "TP-Link",
+   "c": "Redes",
+   "p": 349,
+   "s": "Wi-Fi 6 · Doble banda",
+   "i": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 19,
+   "n": "Parlantes compactos USB",
+   "b": "Creative",
+   "c": "Periféricos",
+   "p": 119,
+   "s": "Sonido estéreo · Alimentación USB",
+   "i": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+   "id": 20,
+   "n": "Mousepad gamer XL",
+   "b": "Redragon",
+   "c": "Accesorios",
+   "p": 69,
+   "s": "Superficie amplia · Base antideslizante",
+   "i": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=700&q=85"
+  }
+ ]
+}

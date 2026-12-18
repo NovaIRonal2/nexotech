@@ -1,0 +1,11 @@
+name: NexoTech
+type: theme
+description: Tema de la tienda NexoTech.
+package: NexoTech
+core_version_requirement: ^10 || ^11
+base theme: stable9
+libraries:
+  - nexotech_theme/global
+regions:
+  highlighted: Destacado
+  content: Contenido

@@ -1,0 +1,69 @@
+{#
+  Página NexoTech: cabecera, navegación, contenido de Drupal, pie,
+  carrito, checkout y chat Nova.
+#}
+<div class="announcement">Envíos a todo el Perú &nbsp;·&nbsp; Paga con tarjeta, Yape o contra entrega</div>
+<header class="header">
+  <a class="brand" href="{{ path('<front>') }}" aria-label="NexoTech, inicio">
+    <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1d5eff"/><path d="M11 29V11h4l10 12V11h4v18h-4L15 17v12z" fill="#fff"/></svg>
+    <span class="brand-name">NEXO<b>TECH</b><small>Tecnología en Juliaca</small></span>
+  </a>
+  <div class="search"><input id="search" placeholder="Busca laptops, monitores, componentes…" autocomplete="off"><button type="button" data-action="search">Buscar</button></div>
+  <button class="cart-open" type="button" data-action="cart-open"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11h11l2-8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg> Carrito <span id="count">0</span></button>
+</header>
+<nav class="nav">
+  {% for c in ['Todos','Laptops','Computadoras','Componentes','Monitores','Periféricos','Almacenamiento','Redes','Accesorios'] %}
+    <a href="{{ path('<front>') }}#catalogo" data-action="choose" data-cat="{{ c }}">{{ c }}</a>
+  {% endfor %}
+</nav>
+
+<main>
+  {{ page.highlighted }}
+  {{ page.content }}
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div><p class="footer-brand">NEXO<b>TECH</b></p><p>Equipos y accesorios para estudiar, trabajar y jugar, con atención personalizada.</p></div>
+    <div><h4>Catálogo</h4><p>Laptops y computadoras<br>Componentes y monitores<br>Periféricos, redes y almacenamiento</p></div>
+    <div><h4>Medios de pago</h4><p>Tarjeta (Stripe)<br>Yape<br>Contra entrega</p></div>
+    <div><h4>Contacto</h4><p>Juliaca, Puno - Perú<br><a href="https://wa.me/51955512753" target="_blank" rel="noopener">WhatsApp 955 512 753</a></p></div>
+  </div>
+  <p class="footer-note">© NexoTech · Proyecto académico. El pago con tarjeta está en modo de prueba.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/51955512753?text=Hola%20NexoTech%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">WhatsApp 955 512 753</a>
+<button class="chat-launch" type="button" data-action="chat-toggle">💬 Hablar con Nova</button>
+<section class="chat" id="chat" aria-label="Chat con Nova">
+  <div class="chat-head"><div><b>✨ Nova · Asistente NexoTech</b><small>Asesor virtual con IA</small></div><button type="button" data-action="chat-toggle" aria-label="Cerrar">×</button></div>
+  <div class="messages" id="messages"><div class="bubble bot">¡Hola! Soy Nova, tu asistente de NexoTech. 👋 Puedo ayudarte a encontrar productos y comparar opciones de este catálogo. ¿Qué necesitas?</div></div>
+  <div class="quick"><button type="button" data-action="quick" data-q="Busco laptop para estudiar">Laptop para estudiar</button><button type="button" data-action="quick" data-q="Quiero una PC gamer">PC gamer</button><button type="button" data-action="quick" data-q="¿Qué productos tienen?">Ver catálogo</button></div>
+  <form class="chat-form" id="chatForm"><input id="question" placeholder="Escribe tu consulta..." autocomplete="off"><button>Enviar</button></form>
+</section>
+
+<div class="overlay" id="overlay"><aside class="drawer"><div class="drawer-head"><h2>Tu carrito</h2><button type="button" data-action="cart-close" aria-label="Cerrar">×</button></div><div class="cart-items" id="cartItems"></div><div class="sum" id="sum">Total: S/ 0.00</div><button class="checkout" type="button" data-action="checkout-start">Continuar compra</button></aside></div>
+
+<div class="checkout-overlay" id="checkoutOverlay">
+  <div class="checkout-panel">
+    <div class="checkout-head"><h2>Finalizar compra</h2><button type="button" data-action="checkout-close" aria-label="Cerrar">×</button></div>
+    <div id="checkoutSummary" class="summary"></div>
+    <form id="checkoutForm" class="checkout-grid" novalidate>
+      <label>Nombre completo<input name="customer" autocomplete="name"></label>
+      <label>Celular<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>Ciudad<input name="city" autocomplete="address-level2"></label>
+      <label>Dirección de entrega<input name="address" autocomplete="street-address"></label>
+      <fieldset class="wide pay-methods">
+        <legend>Medio de pago</legend>
+        <label><input type="radio" name="payment" value="Tarjeta" checked><span><b>Tarjeta</b><small>Pago seguro con Stripe</small></span></label>
+        <label><input type="radio" name="payment" value="Yape"><span><b>Yape</b><small>Escanea nuestro QR</small></span></label>
+        <label><input type="radio" name="payment" value="Contra entrega"><span><b>Contra entrega</b><small>Pagas al recibir</small></span></label>
+      </fieldset>
+      <div class="wide yape-box" id="yapeBox" hidden>
+        <img class="yape-qr" id="yapeQr" src="{{ base_path ~ directory }}/images/yape.png" alt="Código QR de Yape">
+        <div><b>Yapea <span id="yapeAmount"></span></b><p>Escanea el código. Confirma el pedido y envíanos la captura por WhatsApp.</p></div>
+      </div>
+      <div class="checkout-actions wide"><button type="button" class="cancel" data-action="checkout-close">Cancelar</button><button type="submit" class="confirm">Confirmar pedido</button></div>
+    </form>
+    <div class="order-success" id="orderSuccess" hidden></div>
+  </div>
+</div>

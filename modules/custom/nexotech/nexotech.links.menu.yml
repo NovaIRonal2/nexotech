@@ -1,0 +1,4 @@
+nexotech.report:
+  title: 'Ventas y stock'
+  route_name: nexotech.report
+  parent: system.admin

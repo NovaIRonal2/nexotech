@@ -1,0 +1,7 @@
+*.pem
+*.key
+*.env
+*credenciales*
+*.sql
+*.tar
+*.tar.gz

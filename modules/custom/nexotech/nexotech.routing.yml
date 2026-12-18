@@ -1,0 +1,79 @@
+nexotech.home:
+  path: '/tienda'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\StoreController::home'
+    _title: 'NexoTech | Tienda de tecnología'
+  requirements:
+    _permission: 'access content'
+
+nexotech.chat:
+  path: '/api/chat'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\ChatController::send'
+  methods: [POST]
+  requirements:
+    _access: 'TRUE'
+
+
+nexotech.checkout:
+  path: '/api/checkout'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\CheckoutController::checkout'
+  methods: [POST]
+  requirements:
+    _access: 'TRUE'
+
+nexotech.pay_success:
+  path: '/pago/exito'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\CheckoutController::success'
+    _title: 'Resultado del pago'
+  requirements:
+    _access: 'TRUE'
+  options:
+    no_cache: TRUE
+
+nexotech.pay_cancel:
+  path: '/pago/cancelado'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\CheckoutController::cancelled'
+    _title: 'Pago cancelado'
+  requirements:
+    _access: 'TRUE'
+  options:
+    no_cache: TRUE
+
+nexotech.report:
+  path: '/admin/nexotech/reporte'
+  defaults:
+    _form: '\Drupal\nexotech\Form\ReportForm'
+    _title: 'Ventas y stock'
+  requirements:
+    _permission: 'administer nodes'
+
+nexotech.report_pdf:
+  path: '/admin/nexotech/reporte.pdf'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\ReportController::pdf'
+  requirements:
+    _permission: 'administer nodes'
+  options:
+    no_cache: TRUE
+
+nexotech.receipt:
+  path: '/nota/{order_id}/{token}'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\ReportController::receipt'
+  requirements:
+    _access: 'TRUE'
+    order_id: '\d+'
+  options:
+    no_cache: TRUE
+
+nexotech.imagenes:
+  path: '/imagenes-proyecto'
+  defaults:
+    _controller: '\Drupal\nexotech\Controller\ImagenesController::page'
+    _title: 'Imágenes del proyecto'
+  requirements:
+    _permission: 'access content'

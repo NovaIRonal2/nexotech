@@ -1,0 +1,28 @@
+<?php
+
+/**
+ * @file
+ * Módulo NexoTech.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function nexotech_theme(): array {
+  return [
+    'nexotech_store' => [
+      'variables' => [
+        'categories' => [],
+        'products' => [],
+      ],
+      'template' => 'nexotech-store',
+    ],
+  ];
+}
+
+/**
+ * Implements hook_cron().
+ */
+function nexotech_cron(): void {
+  \Drupal\nexotech\Orders::syncPending();
+}
