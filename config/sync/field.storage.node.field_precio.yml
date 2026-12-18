@@ -1,0 +1,20 @@
+uuid: a3387bb2-3f2f-4044-94e2-342d5a692a6a
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_precio
+field_name: field_precio
+entity_type: node
+type: decimal
+settings:
+  precision: 10
+  scale: 2
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

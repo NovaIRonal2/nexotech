@@ -1,0 +1,19 @@
+uuid: 96194470-4282-4c71-b2b2-5d2933327d77
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_marca
+    - node.type.producto
+id: node.producto.field_marca
+field_name: field_marca
+entity_type: node
+bundle: producto
+label: Marca
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

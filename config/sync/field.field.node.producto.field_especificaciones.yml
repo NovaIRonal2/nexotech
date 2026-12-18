@@ -1,0 +1,19 @@
+uuid: e41233f5-b795-487f-8079-25c8006f6bde
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_especificaciones
+    - node.type.producto
+id: node.producto.field_especificaciones
+field_name: field_especificaciones
+entity_type: node
+bundle: producto
+label: Especificaciones
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

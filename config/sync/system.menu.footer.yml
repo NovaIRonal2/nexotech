@@ -1,0 +1,10 @@
+uuid: b263cd15-6b1d-4ff8-8cac-62c3c81a8dba
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 7yrlW5z9zdg2eBucB2GPqXKSMQfH9lSRSO4DbWF7AFc
+id: footer
+label: Footer
+description: 'Site information links'
+locked: true

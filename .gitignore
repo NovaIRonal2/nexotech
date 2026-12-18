@@ -1,7 +1,10 @@
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/sites/*/settings*.php
+/web/sites/*/files/
 *.pem
 *.key
 *.env
 *credenciales*
-*.sql
-*.tar
-*.tar.gz

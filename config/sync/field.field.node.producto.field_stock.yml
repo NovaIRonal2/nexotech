@@ -1,0 +1,25 @@
+uuid: d84f5f4c-5c5a-4d3b-b177-7c815a9457ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_stock
+    - node.type.producto
+id: node.producto.field_stock
+field_name: field_stock
+entity_type: node
+bundle: producto
+label: Stock
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: 10
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

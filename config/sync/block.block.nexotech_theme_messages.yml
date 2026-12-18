@@ -1,0 +1,22 @@
+uuid: c974cd2d-8a4f-4209-8c97-6ffa9e0bc564
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - nexotech_theme
+_core:
+  default_config_hash: X63yXAyvSNg0vbf4OVicitva0nUZ0pbMyoIfGUXYU3I
+id: nexotech_theme_messages
+theme: nexotech_theme
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Mensajes
+  label_display: '0'
+  provider: system
+visibility: {  }

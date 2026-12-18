@@ -1,0 +1,19 @@
+uuid: b5c3dc3f-c30e-4af5-9088-01f87f70b910
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_imagen_url
+    - node.type.producto
+id: node.producto.field_imagen_url
+field_name: field_imagen_url
+entity_type: node
+bundle: producto
+label: 'URL de imagen'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

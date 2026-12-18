@@ -69,11 +69,3 @@ nexotech.receipt:
     order_id: '\d+'
   options:
     no_cache: TRUE
-
-nexotech.imagenes:
-  path: '/imagenes-proyecto'
-  defaults:
-    _controller: '\Drupal\nexotech\Controller\ImagenesController::page'
-    _title: 'Imágenes del proyecto'
-  requirements:
-    _permission: 'access content'

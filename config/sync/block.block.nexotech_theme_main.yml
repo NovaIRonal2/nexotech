@@ -1,0 +1,22 @@
+uuid: b2b57d78-66c8-4700-ba45-503e1472c3d2
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - nexotech_theme
+_core:
+  default_config_hash: 3GwVYmWSxkdtWoLfQDlYL4D3jQZKtpNX1SKV0UK6vCA
+id: nexotech_theme_main
+theme: nexotech_theme
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Contenido principal'
+  label_display: '0'
+  provider: system
+visibility: {  }

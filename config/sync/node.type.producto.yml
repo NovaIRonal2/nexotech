@@ -1,0 +1,11 @@
+uuid: 2d283364-4207-4fe1-951e-e61103c5bea3
+langcode: en
+status: true
+dependencies: {  }
+name: Producto
+type: producto
+description: 'Producto de la tienda NexoTech.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

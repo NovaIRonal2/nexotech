@@ -1,0 +1,64 @@
+uuid: bcfef3e0-d453-42d2-8d92-4667a6725ce9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.producto.field_categoria
+    - field.field.node.producto.field_especificaciones
+    - field.field.node.producto.field_imagen_url
+    - field.field.node.producto.field_marca
+    - field.field.node.producto.field_precio
+    - field.field.node.producto.field_stock
+    - node.type.producto
+  module:
+    - user
+id: node.producto.default
+targetEntityType: node
+bundle: producto
+mode: default
+content:
+  field_categoria:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_especificaciones:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_marca:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_precio:
+    type: number_decimal
+    label: above
+    settings:
+      thousand_separator: ''
+      decimal_separator: .
+      scale: 2
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_imagen_url: true
+  field_stock: true
